@@ -1,0 +1,1 @@
+The MCP Railway Management System is a simple and practical project developed to make railway operations easier to manage. It helps in handling tasks like booking tickets, checking train schedules, managing passenger details, and cancelling reservations. The system is designed with a user-friendly approach so that both users and administrators can use it without difficulty.
